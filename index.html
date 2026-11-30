@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visual Mind Map Editor — Drag, Connect &amp; Organise Ideas | SP MindMap — SP Siam Ahmed Project</title>
+<meta name="description" content="Build visual mind maps in your browser: add and drag nodes, colour branches, collapse ideas, zoom and pan, save maps on your device, and export JSON or PNG. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-mindmap/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Visual Mind Map Editor | SP MindMap — SP Siam Ahmed Project">
+<meta property="og:description" content="Drag nodes, colour branches, collapse ideas and export your mind map as JSON or PNG. Free, no sign-up, saved on your device.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-mindmap/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-mindmap/favicon.svg">
+<meta property="og:site_name" content="SP MindMap">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Visual Mind Map Editor | SP MindMap — SP Siam Ahmed Project">
+<meta name="twitter:description" content="Build, organise and export mind maps in the browser. Free, no sign-up.">
+<meta name="theme-color" content="#9A3412">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP MindMap","url":"https://spiamahmed69.github.io/sp-mindmap/","description":"A visual mind map editor in the browser: draggable nodes, connectors, colours, collapse, zoom, pan, multiple saved maps, JSON and PNG export.","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-mindmap/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#editor">Skip to the mind map editor</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="#fff" stroke="none"/><circle cx="12" cy="12" r="3" fill="none"/><circle cx="4.5" cy="5" r="2.2"/><circle cx="19.5" cy="5" r="2.2"/><circle cx="4.5" cy="19" r="2.2"/><circle cx="19.5" cy="19" r="2.2"/><path d="M10 10.5 6.2 6.8M14 10.5l3.8-3.7M10 13.5l-3.8 3.7M14 13.5l3.8 3.7"/></svg></span><span><b>SP MindMap</b><span>Think · Connect · Organise</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Editor</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">Mind mapping · Brainstorming · Study notes</p>
+<h1>Turn a tangle of ideas into a map you can see</h1>
+<p class="lead">Start from one central idea and grow it branch by branch. Drag nodes where they belong, colour the branches, fold away the parts you are not working on — and keep every map saved on your own device.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#editor">Open the editor</a>
+<a class="btn btn-ghost" href="how-to.html">How to use it</a>
+</div>
+<div class="kbd-row" aria-label="Keyboard shortcuts"><span><kbd>Tab</kbd> add child</span><span><kbd>Enter</kbd> add sibling</span><span><kbd>Double-click</kbd> edit node</span><span><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo</span></div>
+</div>
+<div class="hero-card">
+<h2>Your first map is ready</h2>
+<p class="muted small">The editor below opens with an example map — <b>Central Idea</b> with Ideas, Plan and Notes branches. Click any node to select it, double-click to rename it, and drag it to move it. Everything you change is saved automatically in this browser.</p>
+<p class="muted small" style="margin-bottom:0">No account, no upload, no sign-up. Your maps never leave your device unless you choose to export them.</p>
+</div></div>
+<div class="stat-row">
+<div class="stat"><b>6</b><span>node colours</span></div>
+<div class="stat"><b>∞</b><span>maps you can keep</span></div>
+<div class="stat"><b>2</b><span>export formats: JSON &amp; PNG</span></div>
+<div class="stat"><b>0</b><span>accounts needed</span></div>
+</div></div></section>
+
+<section id="editor"><div class="wrap">
+<div class="section-head">
+<h2>The editor</h2>
+<p class="muted">Click a node to select it. Drag a node to move it, drag the empty canvas to pan, and use the toolbar for everything else.</p>
+</div>
+<div class="editor-shell">
+<div class="toolbar" role="toolbar" aria-label="Mind map tools">
+<span class="map-picker">
+<label class="visually-hidden" for="map-select">Choose a mind map</label>
+<select id="map-select" aria-label="Choose a mind map"></select>
+<button type="button" class="tool-btn" id="btn-new-map" title="Create a new mind map"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New map</button>
+<button type="button" class="tool-btn" id="btn-rename-map" title="Rename this map">Rename</button>
+<button type="button" class="tool-btn" id="btn-delete-map" title="Delete this map">Delete map</button>
+</span>
+<span class="sep" aria-hidden="true"></span>
+<button type="button" class="tool-btn" id="btn-undo" title="Undo the last change (Ctrl+Z)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></svg>Undo</button>
+<button type="button" class="tool-btn" id="btn-add-child" title="Add a child node to the selected node (Tab)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Child</button>
+<button type="button" class="tool-btn" id="btn-add-sibling" title="Add a sibling node (Enter)">Sibling</button>
+<button type="button" class="tool-btn" id="btn-delete-node" title="Delete the selected node">Delete node</button>
+<span class="sep" aria-hidden="true"></span>
+<span class="colour-dots" id="colour-dots" role="group" aria-label="Node colour"></span>
+<span class="sep" aria-hidden="true"></span>
+<button type="button" class="tool-btn" id="btn-zoom-out" title="Zoom out" aria-label="Zoom out">−</button>
+<button type="button" class="tool-btn" id="btn-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+<button type="button" class="tool-btn" id="btn-fit" title="Fit the whole map on screen">Fit</button>
+<span class="sep" aria-hidden="true"></span>
+<button type="button" class="tool-btn" id="btn-export-json" title="Download this map as a JSON file">Export JSON</button>
+<button type="button" class="tool-btn" id="btn-import-json" title="Open a mind map from a JSON file">Import JSON</button>
+<button type="button" class="tool-btn" id="btn-export-png" title="Download this map as a PNG image">Export PNG</button>
+<input type="file" id="import-file" accept=".json,application/json" class="visually-hidden" aria-label="Choose a mind map JSON file to import">
+<span class="search-box">
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<label class="visually-hidden" for="search-input">Search nodes</label>
+<input type="search" id="search-input" placeholder="Search nodes…" autocomplete="off">
+<button type="button" class="tool-btn" id="btn-clear-search" title="Clear search" aria-label="Clear search">✕</button>
+</span>
+</div>
+<div class="canvas-wrap" id="canvas-wrap">
+<div class="canvas-hint" id="canvas-hint"><b>Your map has only a central node.</b><br>Select it and press <kbd>Tab</kbd> or the <b>Child</b> button to grow your first branch.</div>
+<div class="world" id="world"><svg id="links" aria-hidden="true"></svg></div>
+</div>
+<div class="status-bar" id="status-bar"><span>Loading your maps…</span></div>
+<span id="toast" role="status" aria-live="polite"></span>
+</div>
+<p class="small muted" style="margin-top:12px">Tip: double-click the empty canvas to add a child to the selected node. Hold <kbd>Ctrl</kbd> and scroll to zoom. Your maps are stored in this browser's local storage — clearing browser data removes them, so export a JSON backup of maps you care about.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><h2>Why map your thinking?</h2><p class="muted">A list hides how ideas connect. A mind map shows it at a glance.</p></div>
+<div class="card-grid">
+<article class="card"><span class="icon-chip warm" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2.2"/><circle cx="19" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M10 10.5 6.5 6.8M14 10.5l3.5-3.7M10 13.5l-3.5 3.7M14 13.5l3.5 3.7"/></svg></span><h3>See the connections</h3><p class="muted small">Branches show what belongs together, so a plan, an essay outline or a revision topic stops being a wall of text.</p></article>
+<article class="card"><span class="icon-chip" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h3>Brainstorm without friction</h3><p class="muted small">Press Tab, type, press Tab again. Ideas land on the map as fast as you think them — you can tidy them up later by dragging.</p></article>
+<article class="card"><span class="icon-chip gold" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span><h3>Fold away the noise</h3><p class="muted small">Collapse a branch to hide its sub-ideas and focus on one part of the map, then expand it again when you need the detail.</p></article>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP MindMap</h3><p class="muted small">A visual mind map editor that runs entirely in your browser. Create, drag, colour, collapse and export your maps — your data stays on your own device.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Mind map editor</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-mindmap">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-mindmap/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-mindmap">github.com/spiamahmed69/sp-mindmap</a>.</p>
+</div></footer>
+<script src="js/modules/mindmap.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
